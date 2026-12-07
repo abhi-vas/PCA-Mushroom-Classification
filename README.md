@@ -1,6 +1,4 @@
-### Name: Abhimanyu Vashishtha  
-### Roll no: DA25C001
-### The Assignment 2 is submitted in Assignment 2.ipnyb
+
 
 ## 📌 Project Overview
 This project evaluates the impact of **Principal Component Analysis (PCA)** compared to a **Standardized Logistic Regression model** for classifying mushrooms as **edible** or **poisonous**.  
